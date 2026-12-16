@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+<rect width="100%" height="100%" fill="#0e3d24"/>
+<text x="80" y="28" font-family="monospace" font-size="17" fill="#f2e8c9">ARA 954 — roofline de brinquedo (chips fictícios)</text>
+<line x1="80.0" y1="420.0" x2="80.0" y2="50.0" stroke="#1d5c38"/>
+<text x="72.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">0.5</text>
+<line x1="150.0" y1="420.0" x2="150.0" y2="50.0" stroke="#1d5c38"/>
+<text x="142.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">1</text>
+<line x1="220.0" y1="420.0" x2="220.0" y2="50.0" stroke="#1d5c38"/>
+<text x="212.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">2</text>
+<line x1="290.0" y1="420.0" x2="290.0" y2="50.0" stroke="#1d5c38"/>
+<text x="282.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">4</text>
+<line x1="360.0" y1="420.0" x2="360.0" y2="50.0" stroke="#1d5c38"/>
+<text x="352.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">8</text>
+<line x1="430.0" y1="420.0" x2="430.0" y2="50.0" stroke="#1d5c38"/>
+<text x="422.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">16</text>
+<line x1="500.0" y1="420.0" x2="500.0" y2="50.0" stroke="#1d5c38"/>
+<text x="492.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">32</text>
+<line x1="570.0" y1="420.0" x2="570.0" y2="50.0" stroke="#1d5c38"/>
+<text x="562.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">64</text>
+<line x1="640.0" y1="420.0" x2="640.0" y2="50.0" stroke="#1d5c38"/>
+<text x="632.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">128</text>
+<line x1="710.0" y1="420.0" x2="710.0" y2="50.0" stroke="#1d5c38"/>
+<text x="702.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">256</text>
+<line x1="780.0" y1="420.0" x2="780.0" y2="50.0" stroke="#1d5c38"/>
+<text x="772.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">512</text>
+<line x1="850.0" y1="420.0" x2="850.0" y2="50.0" stroke="#1d5c38"/>
+<text x="842.0" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">1024</text>
+<line x1="80" y1="420.0" x2="850" y2="420.0" stroke="#1d5c38"/>
+<text x="30" y="424.0" font-family="monospace" font-size="11" fill="#bcd8c2">1</text>
+<line x1="80" y1="358.3" x2="850" y2="358.3" stroke="#1d5c38"/>
+<text x="30" y="362.3" font-family="monospace" font-size="11" fill="#bcd8c2">4</text>
+<line x1="80" y1="296.7" x2="850" y2="296.7" stroke="#1d5c38"/>
+<text x="30" y="300.7" font-family="monospace" font-size="11" fill="#bcd8c2">16</text>
+<line x1="80" y1="235.0" x2="850" y2="235.0" stroke="#1d5c38"/>
+<text x="30" y="239.0" font-family="monospace" font-size="11" fill="#bcd8c2">64</text>
+<line x1="80" y1="173.3" x2="850" y2="173.3" stroke="#1d5c38"/>
+<text x="30" y="177.3" font-family="monospace" font-size="11" fill="#bcd8c2">256</text>
+<line x1="80" y1="111.7" x2="850" y2="111.7" stroke="#1d5c38"/>
+<text x="30" y="115.7" font-family="monospace" font-size="11" fill="#bcd8c2">1024</text>
+<line x1="80" y1="50.0" x2="850" y2="50.0" stroke="#1d5c38"/>
+<text x="30" y="54.0" font-family="monospace" font-size="11" fill="#bcd8c2">4096</text>
+<polyline points="80.0,420.0 150.0,420.0 220.0,420.0 290.0,420.0 360.0,420.0 430.0,416.2 500.0,385.4 570.0,354.6 640.0,323.7 710.0,292.9 780.0,275.1 850.0,275.1" fill="none" stroke="#c96f2e" stroke-width="3"/>
+<circle cx="750.5" cy="275.1" r="5" fill="#c96f2e"/>
+<text x="759.5" y="269.1" font-family="monospace" font-size="12" fill="#c96f2e">Bolso NPU-4 · 26 TOPS</text>
+<polyline points="80.0,420.0 150.0,419.6 220.0,388.8 290.0,358.0 360.0,327.1 430.0,296.3 500.0,265.5 570.0,234.6 640.0,203.8 710.0,173.0 780.0,164.5 850.0,164.5" fill="none" stroke="#2e7dc9" stroke-width="3"/>
+<circle cx="729.2" cy="164.5" r="5" fill="#2e7dc9"/>
+<text x="738.2" y="158.5" font-family="monospace" font-size="12" fill="#2e7dc9">Brasa X2 · 312 TOPS</text>
+<polyline points="80.0,397.1 150.0,366.2 220.0,335.4 290.0,304.6 360.0,273.7 430.0,242.9 500.0,212.1 570.0,181.2 640.0,150.4 710.0,119.6 780.0,113.2 850.0,113.2" fill="none" stroke="#3d9b4f" stroke-width="3"/>
+<circle cx="724.4" cy="113.2" r="5" fill="#3d9b4f"/>
+<text x="733.4" y="107.2" font-family="monospace" font-size="12" fill="#3d9b4f">Vetor Pro 80 · 989 TOPS</text>
+<polyline points="80.0,420.0 150.0,420.0 220.0,418.9 290.0,388.1 360.0,357.3 430.0,326.4 500.0,295.6 570.0,264.8 640.0,233.9 710.0,203.1 780.0,172.3 850.0,141.4" fill="none" stroke="#b03a5b" stroke-width="3"/>
+<circle cx="985.2" cy="81.9" r="5" fill="#b03a5b"/>
+<text x="994.2" y="75.9" font-family="monospace" font-size="12" fill="#b03a5b">Fóton-1 (experimental) · 2000 TOPS</text>
+<text x="550" y="446" font-family="monospace" font-size="11" fill="#bcd8c2">intensidade aritmética (ops/byte, log)</text>
+<text x="80" y="452" font-family="monospace" font-size="10" fill="#8fb89b">simulação rotulada — não mede hardware real</text>
+</svg>
