@@ -1,0 +1,11 @@
+{
+  "modelo": {"nome": "Ara-Grande 32B INT8", "parametros_b": 32, "bytes_por_param": 1},
+  "prompt_tokens": 2048,
+  "saida_tokens": 512,
+  "batch": 4,
+  "chips": [
+    {"nome": "Brasa X2", "tops": 312, "memoria_gb": 24, "banda_gbs": 1008, "potencia_w": 350, "preco": 14000},
+    {"nome": "Vetor Pro 80", "tops": 989, "memoria_gb": 80, "banda_gbs": 3350, "potencia_w": 700, "preco": 160000},
+    {"nome": "Fóton-1 (experimental)", "tops": 2000, "memoria_gb": 32, "banda_gbs": 512, "potencia_w": 120, "preco": 90000}
+  ]
+}
